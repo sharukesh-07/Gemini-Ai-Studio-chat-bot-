@@ -12,7 +12,7 @@ const generateBtn = document.getElementById("generateBtn");
 const imageResult = document.getElementById("imageResult");
 
 // Backend URL
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://gemini-ai-studio-chat-bot.onrender.com";
 
 
 // ======================================
