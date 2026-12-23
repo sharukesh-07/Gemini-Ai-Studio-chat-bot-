@@ -115,3 +115,20 @@ GitHub: [sharukesh-07](https://github.com/sharukesh-07)
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
+
+
+## 🚀 Live Demo
+
+**Live Website:** https://gemini-ai-studio-chat-bot.vercel.app
+
+## 🛠️ Deployment
+
+- **Frontend Hosting:** Vercel
+- **Backend Hosting:** Render
+- **Backend Framework:** FastAPI
+- **AI Chat:** Google Gemini API
+- **AI Image Generation:** Pollinations AI
+
+## 🔗 Repository
+
+GitHub: https://github.com/sharukesh-07/Gemini-Ai-Studio-chat-bot-
